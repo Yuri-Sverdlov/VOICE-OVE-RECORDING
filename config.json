@@ -1,0 +1,6 @@
+{
+  "voices_dir": "voices",
+  "output_dir": "output/final",
+  "temperature": 0.90,
+  "use_accent": false
+}
